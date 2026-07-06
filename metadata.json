@@ -1,0 +1,6 @@
+{
+  "name": "Onsite Engineering Solution and Services (OESS) SPC",
+  "description": "Official website of Onsite Engineering Solution and Services (OESS) SPC - Oman's leading provider of advanced surveying instruments, underground utility detection systems, and water line solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
